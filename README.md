@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  Developer focused on building clean, responsive, and practical web applications.<br/>
+  Front-End Developer building clean, responsive, and practical web applications with React, JavaScript & Tailwind CSS.<br/>
   Trained through <b>ITI</b> & <b>NTI</b> programs (Egypt's Ministry of Communications and Information Technology).
 </p>
 
